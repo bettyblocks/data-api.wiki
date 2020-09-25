@@ -1,4 +1,4 @@
-## Welcome to the data-api wiki!
+# Welcome to the Data API wiki!
 
 ## 1. Introduction
 ### [1.1. General information](https://github.com/bettyblocks/data-api/wiki/1.1.-General-information)
