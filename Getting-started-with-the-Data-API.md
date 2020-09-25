@@ -3,7 +3,7 @@ This is the place for all the know-how, tips and tricks to start working with th
 # General
 The data API can be accessed via the URL below. The <identifier> is the unique url part of your application and <app_uuid> can be replaced by the Betty Blocks application id.
 
-https://<identifier>.betty.app/api/runtime/<app_uuid>
+`https://<identifier>.betty.app/api/runtime/<app_uuid>`
 
 This URL will open the GraphQL playground, a place where all queries can be tested.
 
